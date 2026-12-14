@@ -76,6 +76,14 @@ either direction, sends one short press. The switch and the game can end up
 out of step, and flipping again won't fix that: press the keyboard's
 auto-target key once to resync.
 
+## Wiring
+
+![Wiring diagram](wiring.svg)
+
+An Arduino Nano reads the keypad, encoders and toggle switch and sends them
+over UART to an ESP32. The ESP32 reads the lever (pot, thumb stick, finger
+buttons) and is the Bluetooth HID device.
+
 ## Building notes
 
 - **Bind in the game:** Options → Controls. A USB HID joystick is the
