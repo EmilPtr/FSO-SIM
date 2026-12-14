@@ -82,7 +82,7 @@ auto-target key once to resync.
 
 An Arduino Nano reads the keypad, encoders and toggle switch and sends them
 over UART to an ESP32. The ESP32 reads the lever (pot, thumb stick, finger
-buttons) and is the Bluetooth HID device.
+buttons), drives six LEDs with PWM and is the Bluetooth HID device.
 
 ## Building notes
 
