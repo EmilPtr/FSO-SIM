@@ -1,8 +1,9 @@
 # FSO-SIM
 
-A hand-built throttle controller for FreeSpace 2 Open. `sim.md` holds the
-layout: hardware, button and keypad mapping, and building notes. So far
-the project is design only; there is no firmware or code yet.
+A hand-built flight stick for FreeSpace 2 Open. The project is starting
+over: there is no design, firmware or code yet. An earlier throttle design
+was dropped; it is in git history before the commit that removed `sim.md`
+and `wiring.svg`, and is not a requirement for the stick.
 
 ## Related project
 
@@ -10,8 +11,5 @@ ATACS (voice commands for FSO) is a separate project:
 https://github.com/EmilPtr/FSO-ATACS, checked out next to this folder at
 `../FSO-ATACS`.
 
-- Voice handles named ships, named subsystems and wingman orders. The
-  throttle handles the fast, generic controls.
-- The pinky button is ATACS push-to-talk. ATACS listens for a keyboard
-  key (Space by default), not a joystick button.
-- `voice/config.py` in `sim.md` means that file in the ATACS repo.
+- ATACS listens for a keyboard key for push-to-talk (Space by default),
+  not a joystick button.
