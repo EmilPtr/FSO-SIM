@@ -1,5 +1,8 @@
 # FSO-SIM
 
+**On hold: the GitHub repo is archived (2026-12-16).** Unarchive it before
+pushing anything.
+
 A small, hand-built, motorized throttle for FreeSpace 2 Open: a lever
 plus three ETS encoders, with a motor that moves the lever to follow the
 game's speed (match speed). The design is in `throttle.md`; there is no
